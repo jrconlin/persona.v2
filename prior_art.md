@@ -17,5 +17,5 @@ This is an index of things that might be useful.
 * **[ETHOS Protocol](https://ethos-protocol.ai/)
 * **[Computing with Love](https://computingwith.love/)
 * **[Freenet Web of Trust](https://freenet.org/about/faq/#how-does-freenet-handle-harmful-content)
-
+* **[Message Layer Security (MLS)](https://en.wikipedia.org/wiki/Messaging_Layer_Security)** (Interesting because they handle the idea of having shared key information between groups with evolving membership. That might be useful for a few use cases.)
 
