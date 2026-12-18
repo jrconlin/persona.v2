@@ -9,10 +9,13 @@ This is an index of things that might be useful.
     * [Sequoia WoT](https://sequoia-pgp.gitlab.io/sequoia-wot/)
         Sequoia composed an early RFC for WoT
     * [Friend to Friend Network](https://en.wikipedia.org/wiki/Friend-to-friend)
+    * [RealLife.org Web-of-trust](https://github.com/real-life-org/web-of-trust)
 * **[Persona](https://en.wikipedia.org/wiki/Mozilla_Persona) (aka BrowserID)
     Mozilla developed a variant of OpenID or Facebook Connect which used email addresses as identifiers.
 * **[OAuth.1a](https://en.wikipedia.org/wiki/OAuth)
     Intended as a zero trust identification system (OAuth2 came about because complications with OAuth1 were "simplified" but establishing "known, trusted, third parties")
 * **[ETHOS Protocol](https://ethos-protocol.ai/)
 * **[Computing with Love](https://computingwith.love/)
+* **[Freenet Web of Trust](https://freenet.org/about/faq/#how-does-freenet-handle-harmful-content)
+
 
