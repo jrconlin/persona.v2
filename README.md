@@ -17,6 +17,12 @@ See [Requirements](requirements.md) for whatever problems and possible solutions
 
 You're free to submit your own ideas. You're free to go try to build something. You're free to ignore this, or laugh at it, or whatever. I'm not your dad.
 
+## Contributing
+
+If you want to help out, awesome! There's a [Discussion](https://github.com/jrconlin/persona.v2/discussions) section for folk to share ideas (no, it's not a dumb idea, someone else may be thinking the same thing.)
+You're also free to submit PRs for things you think should be added or fixed. Obviously, you're also free to fork things if you want to use this as a base for something else. Again, not your dad.
+
+What I will demand is that we follow a [Code of Conduct](CODE_OF_CONDUCT.md). We attack ideas, not people. We learn more together than apart. 
 
 ## Timeline
 
