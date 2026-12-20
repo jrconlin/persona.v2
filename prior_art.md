@@ -21,3 +21,6 @@ This is an index of things that might be useful.
 (Interesting because they handle the idea of having shared key information between groups with evolving membership. That might be useful for a few use cases.)
 
 * **[Post Quantum JWT](https://00f.net/2026/12/09/post-quantum-jwt/)** Quick discussion about key size with newer crypto.
+
+- [re:claimID](https://www.gnunet.org/en/reclaim/index.html): Self-sovereign, Decentralised Identity Management and Personal Data Sharing
+- [GNU Name System (GNS)](https://www.gnunet.org/en/gns.html): A decentralized, censorship-resistant and privacy-preserving alternative to DNS. Compatible with DNS via a bridge, it works on domain pupetting, and implement a kind of web of trust using friend's zones
